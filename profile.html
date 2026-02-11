@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Govind | Developer Portfolio</title>
+
+  <link rel="stylesheet" href="profile.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for Icons -->
+  <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+</head>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<body>
+
+<header>
+  <nav>
+    <div class="nav-left">
+      <img src="dp1.png" class="nav-img">
+      <span>Govind's Portfolio</span>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#internships">Internships</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="first">
+  <div class="lefts">
+    <h1>Hello, I'm <span class="highlight">Govind</span></h1>
+    <h2>I'm a Passionate Web Developer</h2>
+    <span id="element"></span>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <a href="Govind_Resume.pdf" download class="btn">Download Resume</a>
+      <a href="https://github.com/ninjaom01" target="_blank" class="btn-outline">GitHub</a>
+    </div>
+
+    <!-- Social Icons (KEEPING YOURS) -->
+    <div class="social-icons">
+      <a href="https://www.instagram.com/thegovindchute/" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/govind-chute-124b19241/" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="https://github.com/ninjaom01" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+
+  </div>
+
+  <div class="rights">
+    <img src="govind profile.png" alt="Profile">
+  </div>
+</section>
+
+<hr>
+
+ <!-- ABOUT -->
+  <section id="about" class="section">
+    <h1>About Me</h1>
+    <div class="content-box">
+      <p>
+        I am a Computer Engineering student passionate about backend
+        development and secure application building using Java and Spring Boot.
+        I enjoy creating scalable REST APIs, designing database structures,
+        and implementing authentication systems using JWT and Spring Security.
+      </p>
+
+      <p>
+        During my internship as a Backend Developer, I worked on real-world
+        applications integrating MySQL with Hibernate ORM and optimizing
+        database performance.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h1>Projects</h1>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h2>Banking Management System</h2>
+        <p>Built using Core Java & JDBC with features like account creation,
+           deposit, withdraw and exception handling.</p>
+      </div>
+
+      <div class="card">
+        <h2>Hotel Management System</h2>
+        <p>Developed using Hibernate and MySQL with proper database mapping
+           and CRUD operations.</p>
+      </div>
+
+      <div class="card">
+        <h2>E-Commerce Platform</h2>
+        <p>Full-stack project using Spring Boot, JWT authentication,
+           Spring Security and MySQL integration.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERNSHIPS -->
+  <section id="internships" class="section">
+    <h1>Internships</h1>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h2>Backend Developer Intern</h2>
+        <h3>Muster Dekho (May 2025 – Oct 2025)</h3>
+        <p>
+          Developed RESTful APIs using Spring Boot, implemented JWT-based
+          authentication, integrated MySQL with Hibernate ORM and optimized queries.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Campus Ambassador</h2>
+        <h3>Desire4Travel</h3>
+        <p>
+          Managed campus promotions, coordinated outreach campaigns
+          and developed leadership & communication skills.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <h1>Contact</h1>
+  <p>Email: omchute143@gmail.com</p>
+  <p>Phone: +91 9823596852</p>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 Govind | All Rights Reserved</p>
+</footer>
+<script>
+window.addEventListener("scroll", reveal);
+
+function reveal() {
+  var reveals = document.querySelectorAll(".reveal");
+
+  for (var i = 0; i < reveals.length; i++) {
+    var windowHeight = window.innerHeight;
+    var elementTop = reveals[i].getBoundingClientRect().top;
+    var elementVisible = 100;
+
+    if (elementTop < windowHeight - elementVisible) {
+      reveals[i].classList.add("active");
+    }
+  }
+}
+</script>
+
+</body>
